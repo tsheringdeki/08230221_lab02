@@ -1,0 +1,237 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom right, #f9d29d, #ffd6e8);
+  color: #333;
+  line-height: 1.5;
+  text-align: center; /* Center all headings and main text by default */
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  padding: 20px;
+  text-align: center;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffe4e1;
+}
+
+/* Sections */
+section {
+  padding: 40px;
+  min-height: 100vh;  /* taller pages */
+  line-height: 1.5;
+  text-align: center;  /* center all content inside sections */
+  position: relative;
+}
+
+/* Small decorative images inside sections */
+section .small-pics {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+section .small-pics img {
+  width: 60px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Home / About Me */
+.about-me {
+  display: flex;
+  flex-direction: column; /* stack image and text vertically */
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.about-me img {
+  width: 250px;
+  border-radius: 50%;
+  border: 6px solid #ff7eb3;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* Headings */
+h1, h2, h3 {
+  text-align: center; /* ensure all headings are centered */
+  margin-bottom: 15px;
+}
+
+/* Education */
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+  justify-items: center; /* center all edu cards in the grid */
+}
+
+.edu-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+  cursor: pointer;
+  text-align: justify; /* text inside card justified */
+}
+
+.edu-card:hover {
+  transform: scale(1.08);
+  background: #ffe4ec;
+}
+
+.edu-card img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+/* Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  justify-items: center; /* center gallery items */
+}
+
+.gallery-item {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  text-align: justify;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+  background: #fff0f5;
+}
+
+.gallery-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center; /* center skill cards */
+  text-align: justify;
+}
+
+.skill {
+  background: #fff0f5;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-8px);
+  background: #ffe4e1;
+}
+
+/* Projects */
+.project-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 20px auto;
+  width: 60%;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  transition: 0.3s;
+  text-align: justify;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+  background: #fff5f8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #ff758c;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ff4e78;
+}
+
+/* Contact */
+.contact {
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Footer */
+footer {
+  background: #ff7eb3;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  color: white;
+}
+
+.social-icons {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+
+.social-icons img {
+  width: 30px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-me {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .edu-grid, .skills-grid, .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
